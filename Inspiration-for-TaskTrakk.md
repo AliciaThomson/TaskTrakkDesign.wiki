@@ -8,6 +8,7 @@ An important part of design is doing your research. Before starting a design I l
 ## Issue Tracker UI
 
 **GitHub Issue Tracker**
+https://guides.github.com/features/issues/
 
 ![](https://guides.github.com/features/issues/listing-screen.png)
 I really like the simplicity of this view. I like that it shows the total number of open issues. Commenting is a crucial feature. Showing the author below the label helps keep the view simple and is important to know in a development team.
