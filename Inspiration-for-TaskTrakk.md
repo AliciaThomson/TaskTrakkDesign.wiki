@@ -1,5 +1,3 @@
-# Inspiration for TaskTrakk
-
 An important part of design is doing your research. Before starting a design I like to review other similar successful designs and make note of what I like about them.
 
 **Objective**: To create a fun, creative and easy to use issue tracker for developers. 
