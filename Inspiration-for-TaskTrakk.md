@@ -2,9 +2,31 @@
 
 An important part of design is doing your research. Before starting a design I like to review other similar successful designs and make note of what I like about them.
 
+**Objective**: To create a fun, creative and easy to use issue tracker for developers. 
+
+
 ## Issue Tracker UI
 
+**GitHub Issue Tracker**
 
+![](https://guides.github.com/features/issues/listing-screen.png)
+I really like the simplicity of this view. I like that it shows the total number of open issues. Commenting is a crucial feature. Showing the author below the label helps keep the view simple and is important to know in a development team.
+
+**Zoho Issue Tracker**
+https://www.zoho.com/projects/tasks.html
+
+![](https://www.zohowebstatic.com/sites/default/files/submit-organize-issues.png)
+
+The Bug Label, date created, assignee, status and severity are crucial for the MVP
+Milestones is a cool feature which they use a label, start date, end date and number of tasks.
+The Kanban view is a great option for users to change their layout. 
+
+**Jira Bug Tracking**
+https://www.atlassian.com/software/jira/bug-tracking
+
+![](https://confluence.atlassian.com/bitbucket/files/304578655/598940346/5/1510075399103/issuepage-tutorials_issuelist-sidexpand.png)
+
+I like the option to add tags. The tabs at the top make it easy to filter. Search is also an important feature to have.
 
 ## UI Style
  
